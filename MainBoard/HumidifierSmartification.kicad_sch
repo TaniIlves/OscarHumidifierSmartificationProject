@@ -6759,7 +6759,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "25088778-5796-473d-bebc-8db5ddce96e6")
-		(property "Reference" "H1"
+		(property "Reference" "H4"
 			(at 267.97 158.7499 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6817,7 +6817,7 @@
 		(instances
 			(project "HumidifierSmartification"
 				(path "/19281082-60f9-47df-a2e0-6cbcfa09f9ea"
-					(reference "H1")
+					(reference "H4")
 					(unit 1)
 				)
 			)
@@ -6996,7 +6996,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2f2b0244-240e-40a2-a219-a1f08d46e064")
-		(property "Reference" "J4"
+		(property "Reference" "J5"
 			(at 38.735 144.78 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7058,7 +7058,7 @@
 		(instances
 			(project "HumidifierSmartification"
 				(path "/19281082-60f9-47df-a2e0-6cbcfa09f9ea"
-					(reference "J4")
+					(reference "J5")
 					(unit 1)
 				)
 			)
@@ -7076,7 +7076,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "325e69e6-47fa-4858-b84c-1193a7047b98")
-		(property "Reference" "J6"
+		(property "Reference" "J1"
 			(at 255.27 33.0201 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7170,7 +7170,7 @@
 		(instances
 			(project "HumidifierSmartification"
 				(path "/19281082-60f9-47df-a2e0-6cbcfa09f9ea"
-					(reference "J6")
+					(reference "J1")
 					(unit 1)
 				)
 			)
@@ -7188,7 +7188,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "39733ac1-bd70-4c9f-81c7-c67279161d88")
-		(property "Reference" "J1"
+		(property "Reference" "J2"
 			(at 38.735 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7259,7 +7259,7 @@
 		(instances
 			(project "HumidifierSmartification"
 				(path "/19281082-60f9-47df-a2e0-6cbcfa09f9ea"
-					(reference "J1")
+					(reference "J2")
 					(unit 1)
 				)
 			)
@@ -7356,7 +7356,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "454b0faf-00e3-4b02-914e-38fc353c2c37")
-		(property "Reference" "J2"
+		(property "Reference" "J3"
 			(at 255.27 58.4201 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7426,7 +7426,7 @@
 		(instances
 			(project "HumidifierSmartification"
 				(path "/19281082-60f9-47df-a2e0-6cbcfa09f9ea"
-					(reference "J2")
+					(reference "J3")
 					(unit 1)
 				)
 			)
@@ -8257,7 +8257,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a1ff3721-d108-4872-b9e8-3ec28dd1ae1a")
-		(property "Reference" "H2"
+		(property "Reference" "H3"
 			(at 247.65 158.7499 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8315,7 +8315,7 @@
 		(instances
 			(project "HumidifierSmartification"
 				(path "/19281082-60f9-47df-a2e0-6cbcfa09f9ea"
-					(reference "H2")
+					(reference "H3")
 					(unit 1)
 				)
 			)
@@ -8333,7 +8333,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "acba84b4-bd1e-4674-aac4-d8d91b0e2062")
-		(property "Reference" "J5"
+		(property "Reference" "J6"
 			(at 38.735 154.94 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8395,7 +8395,7 @@
 		(instances
 			(project "HumidifierSmartification"
 				(path "/19281082-60f9-47df-a2e0-6cbcfa09f9ea"
-					(reference "J5")
+					(reference "J6")
 					(unit 1)
 				)
 			)
@@ -8973,7 +8973,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d8798385-5b51-4af8-bbe6-c53662f1011f")
-		(property "Reference" "J3"
+		(property "Reference" "J4"
 			(at 255.27 93.9801 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9040,7 +9040,7 @@
 		(instances
 			(project "HumidifierSmartification"
 				(path "/19281082-60f9-47df-a2e0-6cbcfa09f9ea"
-					(reference "J3")
+					(reference "J4")
 					(unit 1)
 				)
 			)
@@ -9137,7 +9137,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "dfeeec9e-ce6c-4cf0-b4bc-ec641209b8ce")
-		(property "Reference" "H4"
+		(property "Reference" "H2"
 			(at 267.97 151.1299 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9195,7 +9195,7 @@
 		(instances
 			(project "HumidifierSmartification"
 				(path "/19281082-60f9-47df-a2e0-6cbcfa09f9ea"
-					(reference "H4")
+					(reference "H2")
 					(unit 1)
 				)
 			)
@@ -9449,7 +9449,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "efbac410-f3b8-40da-836b-24d134f9e5d3")
-		(property "Reference" "H3"
+		(property "Reference" "H1"
 			(at 247.65 151.1299 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9507,7 +9507,7 @@
 		(instances
 			(project "HumidifierSmartification"
 				(path "/19281082-60f9-47df-a2e0-6cbcfa09f9ea"
-					(reference "H3")
+					(reference "H1")
 					(unit 1)
 				)
 			)
